@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adi's Portfolio</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Pacifico&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Adi'sPortfolio</div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <button id="theme-toggle" class="theme-toggle"><i class="fa-solid fa-moon"></i></button>
+    </header>
+
+    <section class="hero fade-up" id="home">
+        <div class="blob blob1"></div>
+        <div class="blob blob2"></div>
+
+        <div class="hero-text">
+            <p class="intro">Hello, I'm</p>
+            <h1 class="gradient-text">Aditya Prasad Dash</h1>
+            <h2 class="typing-text"><span id="changing-text"></span></h2>
+            <p class="tagline">I design delightful, high-performance web experiences.</p>
+        </div>
+        <div class="hero-img">
+            <lottie-player src="https://assets2.lottiefiles.com/packages/lf20_jcikwtux.json" background="transparent"
+                speed="1" style="width: 320px; height: 320px;" loop autoplay>
+            </lottie-player>
+        </div>
+    </section>
+
+    <section class="stats fade-up">
+        <div class="stats-grid">
+            <div class="stat-card fade-up">
+                <h3><span class="counter" data-target="10">0</span>+</h3>
+                <p>Projects Completed</p>
+            </div>
+            <div class="stat-card fade-up">
+                <h3><span class="counter" data-target="200">0</span>+</h3>
+                <p>Coding Hours</p>
+            </div>
+            <div class="stat-card fade-up">
+                <h3><span class="counter" data-target="5">0</span>+</h3>
+                <p>Certificates</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects fade-up">
+        <h2>Projects</h2>
+        <div class="project-list">
+            <div class="project-card fade-up">
+                <h3>Portfolio Website</h3>
+                <p>A modern personal portfolio website with responsive design.</p>
+            </div>
+            <div class="project-card fade-up">
+                <h3>E-commerce Site</h3>
+                <p>An online store with product listings, cart, and checkout functionality.</p>
+            </div>
+            <div class="project-card fade-up">
+                <h3>Blog Platform</h3>
+                <p>A simple blog platform with user authentication and CRUD features.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about fade-up">
+        <div class="about-card">
+            <h2>About Me</h2>
+            <p>I'm a passionate <strong>Front-end Developer</strong> who cares about clean code,
+                performance and thoughtful design. I love turning ideas from concept to production
+                and optimizing for real users.</p>
+            <p>Beyond coding, I enjoy solving problems, collaborating in teams, and continuously
+                learning new technologies to stay ahead in the tech world.</p>
+
+            <div class="about-actions">
+                <a href="resume.pdf" class="btn" target="_blank">View Resume</a>
+                <a href="resume.pdf" class="btn" download>Download Resume</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills fade-up">
+        <div class="skills-card">
+            <h2>My Skills</h2>
+            <div class="skill-grid">
+                <span class="fade-up"><i class="fa-brands fa-html5"></i> HTML</span>
+                <span class="fade-up"><i class="fa-brands fa-css3-alt"></i> CSS</span>
+                <span class="fade-up"><i class="fa-brands fa-js"></i> Javascript</span>
+                <span class="fade-up"><i class="fa-brands fa-react"></i> React.js</span>
+                <span class="fade-up"><i class="fa-brands fa-react"></i> Next.js</span>
+                <span class="fade-up"><i class="fa-solid fa-database"></i> SQL</span>
+                <span class="fade-up"><i class="fa-brands fa-python"></i> Python</span>
+                <span class="fade-up"><i class="fa-solid fa-code"></i> C++</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="education">
+        <h2>Education</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>Matriculation</h3>
+                    <p>Sri Satya Sai Vidya Vihar, Odisha (2020)</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>Intermediate</h3>
+                    <p>The Mother’s International Higher Secondary School, Odisha (2020–22)</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>Graduation</h3>
+                    <p>B.Tech in Computer Science & Engineering, NIST University, Odisha (2022–26)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="achievements" class="achievements fade-up">
+        <h2>Certifications</h2>
+        <div class="achievements-grid">
+            <div class="achievements-card fade-up">
+                <i class="fa-solid fa-award"></i>
+                <h3>Python Programming from Infosys</h3>
+                <p>Learnt Python Programming from Infosys Spring-boot program</p>
+                <div class="certificate-btn">
+                    <a href="certification.pdf" class="btn" target="_blank">View Certificate</a>
+                </div>
+            </div>
+            <div class="achievements-card fade-up">
+                <i class="fa-solid fa-award"></i>
+                <h3>Data Science using Python</h3>
+                <p>Learnt about the concepts of Data Science and solved problems using Python Programming</p>
+                <div class="certificate-btn">
+                    <a href="certification.pdf" class="btn" target="_blank">View Certificate</a>
+                </div>
+            </div>
+            <div class="achievements-card fade-up">
+                <i class="fa-solid fa-award"></i>
+                <h3>Machine Learning & Data Science Skill-Up</h3>
+                <p>Learnt different concepts of Machine Learning & Data Science from basics to advance on GeeksforGeeks
+                    Skill-Up program</p>
+                <div class="certificate-btn">
+                    <a href="certification.pdf" class="btn" target="_blank">View Certificate</a>
+                </div>
+            </div>
+            <div class="achievements-card fade-up">
+                <i class="fa-solid fa-award"></i>
+                <h3>Networking Basics</h3>
+                <p>Learnt about the basics of networking from Cisco academy</p>
+                <div class="certificate-btn">
+                    <a href="certification.pdf" class="btn" target="_blank">View Certificate</a>
+                </div>
+            </div>
+            <div class="achievements-card fade-up">
+                <i class="fa-solid fa-award"></i>
+                <h3>Generative AI</h3>
+                <p>Learnt about generative AI with hands-on practicals by Google</p>
+                <div class="certificate-btn">
+                    <a href="certification.pdf" class="btn" target="_blank">View Certificate</a>
+                </div>
+            </div>
+            <div class="achievements-card fade-up">
+                <i class="fa-solid fa-award"></i>
+                <h3>AWS Serverless Workshop</h3>
+                <p>Attended a workshop on AWS where I learnt about cloud basics</p>
+                <div class="certificate-btn">
+                    <a href="certification.pdf" class="btn" target="_blank">View Certificate</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact fade-up">
+        <h2>Contact Me</h2>
+        <form action="https://formspree.io/f/xldwwoyz" method="POST">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Aditya Prasad Dash. All rights reserved.</p>
+        <div>
+            <a href="https://www.linkedin.com/in/adityaprasaddash03" target="_blank"><i
+                    class="fa-brands fa-linkedin"></i> LinkedIn</a>
+            <a href="https://x.com/ADITYA_DASH_09" target="_blank"><i class="fa-brands fa-x-twitter"></i> X</a>
+            <a href="https://www.instagram.com/aditya_dash_11/" target="_blank"><i class="fa-brands fa-instagram"></i>
+                Instagram</a>
+        </div>
+    </footer>
+
+    <script>
+        const faders = document.querySelectorAll('.fade-up');
+        const appearOnScroll = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('show');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.2 });
+        faders.forEach(fader => appearOnScroll.observe(fader));
+
+        const toggleBtn = document.getElementById("theme-toggle");
+        const body = document.body;
+        const icon = toggleBtn.querySelector("i");
+        if (localStorage.getItem("theme") === "light") {
+            body.classList.add("light-mode");
+            icon.classList.replace("fa-moon", "fa-sun");
+        }
+        toggleBtn.addEventListener("click", () => {
+            body.classList.toggle("light-mode");
+            if (body.classList.contains("light-mode")) {
+                icon.classList.replace("fa-moon", "fa-sun");
+                localStorage.setItem("theme", "light");
+            } else {
+                icon.classList.replace("fa-sun", "fa-moon");
+                localStorage.setItem("theme", "dark");
+            }
+        });
+
+        const roles = ["Web Developer", "Ml Engineer", "Prompt Engineer", "Designer", "Problem Solver", "Tech Enthusiast"];
+        const textElement = document.getElementById("changing-text");
+        let roleIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+
+        const typeSpeed = 100;
+        const eraseSpeed = 50;
+        const holdDelay = 1200;
+
+        function typeEffect() {
+            const word = roles[roleIndex];
+            textElement.textContent = word.slice(0, charIndex);
+
+            if (!isDeleting) {
+                if (charIndex < word.length) {
+                    charIndex++;
+                    setTimeout(typeEffect, typeSpeed);
+                } else {
+                    isDeleting = true;
+                    setTimeout(typeEffect, holdDelay);
+                }
+            } else {
+                if (charIndex > 0) {
+                    charIndex--;
+                    setTimeout(typeEffect, eraseSpeed);
+                } else {
+                    isDeleting = false;
+                    roleIndex = (roleIndex + 1) % roles.length;
+                    setTimeout(typeEffect, typeSpeed);
+                }
+            }
+        }
+        typeEffect();
+        const counters = document.querySelectorAll('.counter');
+        const speed = 200;
+
+        counters.forEach(counter => {
+            const updateCount = () => {
+                const target = +counter.getAttribute('data-target');
+                const count = +counter.innerText;
+                const increment = Math.ceil(target / speed);
+                if (count < target) {
+                    counter.innerText = count + increment;
+                    setTimeout(updateCount, 20);
+                } else {
+                    counter.innerText = target;
+                }
+            };
+            updateCount();
+        });
+    </script>
+</body>
+
+</html>
